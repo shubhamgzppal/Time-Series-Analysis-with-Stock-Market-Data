@@ -1,0 +1,21 @@
+# Core libraries
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+
+# Forecasting models
+statsmodels
+prophet
+scikit-learn
+tensorflow
+
+# Data acquisition
+yfinance
+
+# Web App
+streamlit
+
+# Optional (for saving/loading models)
+joblib
